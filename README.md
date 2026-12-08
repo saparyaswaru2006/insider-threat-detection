@@ -304,7 +304,10 @@ Dataset files and generated outputs are excluded from this repository. Use an au
 - Enhance dashboard visualizations
 - Improve alert management
 - Add further model evaluation and explainability features
-
 ## Author
 
+**Saparya Swaroop**
+
 BTech Computer Science and Engineering (AI & ML) Student
+
+GitHub: [@saparyaswaru2006](https://github.com/saparyaswaru2006)
